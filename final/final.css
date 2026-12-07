@@ -1,43 +1,85 @@
 /*This is the CSS page for our final template.*/
 
+
 .footer p { /* This is how you add styles for only the p text within the footer. */
 	background-color: #cccccc;
 	text-align: center;
 	font-size: 20px;
 	margin-bottom: 0;
+	color: #006989;
 }
 .header {
 	height: auto;
 	font-weight: bold;
-	font-size: 25px;
+	font-size: 40px;
 	text-align: center;
-	font-family: 'Georgia', serif;
+	font-family: "Road Rage", sans-serif;
 	background-color: #006989;
-	color: #362023;
+	color: #B4CDCD;
+	padding-bottom: 5px;
 }
+
+.dw-chart-wrapper {
+    width: 700px !important;
+    max-width: 100% !important;
+    margin: 20px auto !important;
+    display: block;
+    border: 4px solid #006989;
+    border-radius: 12px;
+    padding: 16px;
+    box-sizing: border-box; /* Keeps padding & border inside the 100% width on mobile */
+  }
+  }
+
+h1 {
+	font-size: 40px;
+	font-family: "Road Rage", sans-serif;
+	margin-bottom: 0;
+	margin-top:0; 
+}
+
 h2 {
 	font-size: 20px;
+	margin-bottom: 0;
+	margin-top:0;
+	font-family: "Georgia", sans-serif;
 }
+
+h3 {
+	font-size: 30px;
+	font-color:#392A48;
+	text-decoration: underline;
+}
+
 h4 {
 	font-style: italic;
 	font-size: 17px;
 	font-family: 'Georgia', serif;
 }
-h3 {
-	font-size: 30px;
-	color:#362023;
+
+figure {
+  display: inline-block;
+  text-align: center;
 }
+
+figcaption {
+  font-style: italic;
+  margin-top: 8px;
 }
+
 p {
 	font-family: 'Times New Roman', serif;
 	font-size: 20px;
+	color:#362312;
+	line-height: 1.5;
 }
 
 img {
-	float: right;
-	margin-right: 5%;
-	margin-left: 5%;
+	margin-left: 100px;
+  margin-right: 100px;
 	border-radius: 12px;
+	width: 700px;
+	height: 600px;
 }
 
 
@@ -50,9 +92,54 @@ img {
  	margin-left: 10px;
  	margin-bottom: 30px;
  	margin-top: 30px;
+ 	padding-left: 10px;
+ 	border: 2px solid darkgrey;
  }
  iframe {
  	min-width: 90%;
  	margin-right: 10px;
  }
+ h1 {
+	font-size: 40px;
+	font-family: "Road Rage", sans-serif;
+	margin-bottom: 0;
+}
+
+h2 {
+	font-size: 15px;
+	margin-bottom: 0;
+}
+
+h3 {
+	font-size: 20px;
+	color:#362312;
+}
+
+h4 {
+	font-style: italic;
+	font-size: 10px;
+	font-family: 'Georgia', serif;
+}
+
+p {
+	font-family: 'Times New Roman', serif;
+	font-size: 17px;
+	color:#362312;
+}
+
+img {
+	margin-right: 0px;
+	margin-left: 0px;
+	border-radius: 12px;
+	width: 400px;
+	height: 300px;
+}
+
+ .footer p { /* This is how you add styles for only the p text within the footer. */
+	background-color: #006989;
+	text-align: center;
+	font-size: 20px;
+	margin-bottom: 0;
+	color:#B4CDCD;
+}
 }
